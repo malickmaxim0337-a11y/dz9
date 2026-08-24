@@ -3,7 +3,7 @@
 void main() {
 
     // Задача 1
-     System.out.println("\n\tЗадача 1\n");
+    System.out.println("\n\tЗадача 1\n");
 
     int[] inputArray1 = {15000, 22000, 18000, 30000, 12500};
     double[] outputArray1 = new double[4]; // [сумма, максимум, минимум, среднее]
